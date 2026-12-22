@@ -3114,28 +3114,23 @@
                   </measure>
                </section>
                <section xml:id="section-1-2" n="2" label="Allegretto">
-                  <measure xml:id="measure-13" n="13" facs="#zone-2-6">
-                     <staff xml:id="m13s1" n="1" resp="#app-uploaded-encoding">
+               <measure xml:id="measure-13" n="13" facs="#zone-2-6"><staff xml:id="m13s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m13s1l1" n="1">
                            <mRest xml:id="mr01563"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m13s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m13s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m13s2l1" n="1">
                            <mRest xml:id="mr01564"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m13s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m13s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m13s3l1" n="1">
                            <mRest xml:id="mr01565"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m13s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m13s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m13s4l1" n="1">
                            <mRest xml:id="mr01566"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m13s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m13s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m13s5l1" n="1">
                            <chord xml:id="c01569" dur="4">
                               <note xml:id="n01567" pname="b" oct="3"/>
@@ -3154,58 +3149,47 @@
                               <note xml:id="n01577" pname="d" oct="4"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m13s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m13s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m13s6l1" n="1">
                            <mRest xml:id="mr01579"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m13s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m13s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m13s7l1" n="1">
                            <mRest xml:id="mr01580"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m13s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m13s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m13s8l1" n="1">
                            <mRest xml:id="mr01581"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m13s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m13s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m13s9l1" n="1">
                            <mRest xml:id="mr01582"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m13s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m13s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m13s10l1" n="1">
                            <mRest xml:id="mr01583"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m13s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m13s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m13s11l1" n="1">
                            <mRest xml:id="mr01584"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m13s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m13s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m13s12l1" n="1">
                            <mRest xml:id="mr01585"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m13s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m13s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m13s13l1" n="1">
                            <mRest xml:id="mr01586"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m13s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m13s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m13s14l1" n="1">
                            <mRest xml:id="mr01587"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m13s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m13s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m13s15l1" n="1">
                            <mRest xml:id="mr01588"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m13s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m13s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m13s16l1" n="1">
                            <chord xml:id="c01591" dur="4">
                               <note xml:id="n01589" pname="b" oct="3"/>
@@ -3224,43 +3208,32 @@
                               <note xml:id="n01599" pname="d" oct="4"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m13s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m13s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m13s17l1" n="1">
                            <mRest xml:id="mr01601"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m13s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m13s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m13s18l1" n="1">
                            <mRest xml:id="mr01602"/>
                         </layer>
-                     </staff>
-                     <tempo xml:id="tp01603" staff="1" tstamp="1" place="above">Allegretto</tempo>
-                     <dynam xml:id="d01604" staff="5" tstamp="1" place="below">pp</dynam>
-                     <dynam xml:id="d01605" staff="16" tstamp="1" place="below">p</dynam>
-                  </measure>
-                  <measure xml:id="measure-14" n="14" facs="#zone-2-7">
-                     <staff xml:id="m14s1" n="1" resp="#app-uploaded-encoding">
+                     </staff><tempo xml:id="tp01603" staff="1" tstamp="1" place="above">Allegretto</tempo><dynam xml:id="d01604" staff="5" tstamp="1" place="below">pp</dynam><dynam xml:id="d01605" staff="16" tstamp="1" place="below">p</dynam></measure>
+               <measure xml:id="measure-14" n="14" facs="#zone-2-7"><staff xml:id="m14s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m14s1l1" n="1">
                            <mRest xml:id="mr01606"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m14s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m14s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m14s2l1" n="1">
                            <mRest xml:id="mr01607"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m14s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m14s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m14s3l1" n="1">
                            <mRest xml:id="mr01608"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m14s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m14s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m14s4l1" n="1">
                            <mRest xml:id="mr01609"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m14s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m14s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m14s5l1" n="1">
                            <chord xml:id="c01612" dur="4">
                               <note xml:id="n01610" pname="b" oct="3"/>
@@ -3279,58 +3252,47 @@
                               <note xml:id="n01620" pname="d" oct="4"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m14s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m14s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m14s6l1" n="1">
                            <mRest xml:id="mr01622"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m14s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m14s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m14s7l1" n="1">
                            <mRest xml:id="mr01623"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m14s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m14s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m14s8l1" n="1">
                            <mRest xml:id="mr01624"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m14s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m14s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m14s9l1" n="1">
                            <mRest xml:id="mr01625"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m14s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m14s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m14s10l1" n="1">
                            <mRest xml:id="mr01626"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m14s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m14s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m14s11l1" n="1">
                            <mRest xml:id="mr01627"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m14s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m14s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m14s12l1" n="1">
                            <mRest xml:id="mr01628"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m14s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m14s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m14s13l1" n="1">
                            <mRest xml:id="mr01629"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m14s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m14s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m14s14l1" n="1">
                            <mRest xml:id="mr01630"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m14s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m14s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m14s15l1" n="1">
                            <mRest xml:id="mr01631"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m14s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m14s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m14s16l1" n="1">
                            <chord xml:id="c01634" dur="4">
                               <note xml:id="n01632" pname="b" oct="3"/>
@@ -3349,43 +3311,35 @@
                               <note xml:id="n01642" pname="d" oct="4"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m14s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m14s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m14s17l1" n="1">
                            <mRest xml:id="mr01644"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m14s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m14s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m14s18l1" n="1">
                            <mRest xml:id="mr01645"/>
                         </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-15" n="15" facs="#zone-2-8">
-                     <staff xml:id="m15s1" n="1" resp="#app-uploaded-encoding">
+                     </staff></measure>
+               <measure xml:id="measure-15" n="15" facs="#zone-2-8"><staff xml:id="m15s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m15s1l1" n="1">
                            <mRest xml:id="mr01646"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m15s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m15s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m15s2l1" n="1">
                            <mRest xml:id="mr01647"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m15s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m15s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m15s3l1" n="1">
                            <note xml:id="n01648" pname="e" oct="5" dur="4" artic="acc"/>
                            <note xml:id="n01649" pname="e" oct="5" accid="s" dur="4" artic="acc"/>
                            <note xml:id="n01650" pname="f" oct="5" accid.ges="s" dur="4" dots="1" artic="acc"/>
                            <note xml:id="n01651" pname="a" oct="4" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m15s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m15s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m15s4l1" n="1">
                            <mRest xml:id="mr01652"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m15s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m15s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m15s5l1" n="1">
                            <chord xml:id="c01655" dur="4">
                               <note xml:id="n01653" pname="b" oct="3"/>
@@ -3404,58 +3358,47 @@
                               <note xml:id="n01663" pname="d" oct="4"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m15s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m15s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m15s6l1" n="1">
                            <mRest xml:id="mr01665"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m15s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m15s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m15s7l1" n="1">
                            <mRest xml:id="mr01666"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m15s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m15s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m15s8l1" n="1">
                            <mRest xml:id="mr01667"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m15s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m15s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m15s9l1" n="1">
                            <mRest xml:id="mr01668"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m15s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m15s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m15s10l1" n="1">
                            <mRest xml:id="mr01669"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m15s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m15s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m15s11l1" n="1">
                            <mRest xml:id="mr01670"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m15s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m15s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m15s12l1" n="1">
                            <mRest xml:id="mr01671"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m15s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m15s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m15s13l1" n="1">
                            <mRest xml:id="mr01672"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m15s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m15s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m15s14l1" n="1">
                            <mRest xml:id="mr01673"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m15s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m15s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m15s15l1" n="1">
                            <mRest xml:id="mr01674"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m15s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m15s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m15s16l1" n="1">
                            <chord xml:id="c01677" dur="4">
                               <note xml:id="n01675" pname="b" oct="3"/>
@@ -3474,44 +3417,35 @@
                               <note xml:id="n01685" pname="d" oct="4"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m15s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m15s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m15s17l1" n="1">
                            <mRest xml:id="mr01687"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m15s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m15s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m15s18l1" n="1">
                            <mRest xml:id="mr01688"/>
                         </layer>
-                     </staff>
-                     <dynam xml:id="d01689" staff="3" tstamp="1" place="below">p</dynam>
-                  </measure>
-                  <measure xml:id="measure-16" n="16" facs="#zone-2-9">
-                     <staff xml:id="m16s1" n="1" resp="#app-uploaded-encoding">
+                     </staff><dynam xml:id="d01689" staff="3" tstamp="1" place="below">p</dynam></measure>
+               <measure xml:id="measure-16" n="16" facs="#zone-2-9"><staff xml:id="m16s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m16s1l1" n="1">
                            <mRest xml:id="mr01690"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m16s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m16s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m16s2l1" n="1">
                            <mRest xml:id="mr01691"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m16s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m16s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m16s3l1" n="1">
                            <note xml:id="n01692" pname="a" oct="4" dur="4"/>
                            <note xml:id="n01693" pname="g" oct="4" accid.ges="s" dur="4"/>
                            <note xml:id="n01694" pname="f" oct="4" accid.ges="s" dur="4"/>
                            <note xml:id="n01695" pname="e" oct="4" dur="4"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m16s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m16s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m16s4l1" n="1">
                            <mRest xml:id="mr01696"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m16s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m16s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m16s5l1" n="1">
                            <chord xml:id="c01699" dur="4">
                               <note xml:id="n01697" pname="b" oct="3"/>
@@ -3530,58 +3464,47 @@
                               <note xml:id="n01707" pname="d" oct="4"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m16s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m16s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m16s6l1" n="1">
                            <mRest xml:id="mr01709"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m16s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m16s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m16s7l1" n="1">
                            <mRest xml:id="mr01710"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m16s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m16s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m16s8l1" n="1">
                            <mRest xml:id="mr01711"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m16s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m16s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m16s9l1" n="1">
                            <mRest xml:id="mr01712"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m16s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m16s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m16s10l1" n="1">
                            <mRest xml:id="mr01713"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m16s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m16s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m16s11l1" n="1">
                            <mRest xml:id="mr01714"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m16s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m16s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m16s12l1" n="1">
                            <mRest xml:id="mr01715"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m16s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m16s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m16s13l1" n="1">
                            <mRest xml:id="mr01716"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m16s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m16s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m16s14l1" n="1">
                            <mRest xml:id="mr01717"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m16s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m16s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m16s15l1" n="1">
                            <mRest xml:id="mr01718"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m16s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m16s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m16s16l1" n="1">
                            <chord xml:id="c01721" dur="4">
                               <note xml:id="n01719" pname="b" oct="3"/>
@@ -3600,44 +3523,36 @@
                               <note xml:id="n01729" pname="d" oct="4"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m16s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m16s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m16s17l1" n="1">
                            <mRest xml:id="mr01731"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m16s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m16s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m16s18l1" n="1">
                            <mRest xml:id="mr01732"/>
                         </layer>
-                     </staff>
-                  </measure>
-                  <sb xml:id="sb-2-10" n="1"/>
-                  <measure xml:id="measure-17" n="17" facs="#zone-2-10">
-                     <staff xml:id="m17s1" n="1" resp="#app-uploaded-encoding">
+                     </staff></measure>
+               <sb xml:id="sb-2-10" n="1"/>
+               <measure xml:id="measure-17" n="17" facs="#zone-2-10"><staff xml:id="m17s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m17s1l1" n="1">
                            <mRest xml:id="mr01734"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m17s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m17s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m17s2l1" n="1">
                            <mRest xml:id="mr01735"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m17s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m17s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m17s3l1" n="1">
                            <note xml:id="n01736" pname="e" oct="5" dur="4" artic="acc"/>
                            <note xml:id="n01737" pname="e" oct="5" accid="s" dur="4" artic="acc"/>
                            <note xml:id="n01738" pname="f" oct="5" accid.ges="s" dur="4" dots="1" artic="acc"/>
                            <note xml:id="n01739" pname="a" oct="4" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m17s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m17s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m17s4l1" n="1">
                            <mRest xml:id="mr01740"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m17s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m17s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m17s5l1" n="1">
                            <chord xml:id="c01743" dur="4">
                               <note xml:id="n01741" pname="b" oct="3"/>
@@ -3656,58 +3571,47 @@
                               <note xml:id="n01751" pname="d" oct="4"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m17s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m17s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m17s6l1" n="1">
                            <mRest xml:id="mr01753"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m17s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m17s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m17s7l1" n="1">
                            <mRest xml:id="mr01754"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m17s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m17s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m17s8l1" n="1">
                            <mRest xml:id="mr01755"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m17s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m17s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m17s9l1" n="1">
                            <mRest xml:id="mr01756"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m17s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m17s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m17s10l1" n="1">
                            <mRest xml:id="mr01757"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m17s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m17s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m17s11l1" n="1">
                            <mRest xml:id="mr01758"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m17s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m17s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m17s12l1" n="1">
                            <mRest xml:id="mr01759"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m17s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m17s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m17s13l1" n="1">
                            <mRest xml:id="mr01760"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m17s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m17s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m17s14l1" n="1">
                            <mRest xml:id="mr01761"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m17s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m17s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m17s15l1" n="1">
                            <mRest xml:id="mr01762"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m17s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m17s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m17s16l1" n="1">
                            <chord xml:id="c01765" dur="4">
                               <note xml:id="n01763" pname="b" oct="3"/>
@@ -3726,44 +3630,35 @@
                               <note xml:id="n01773" pname="d" oct="4"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m17s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m17s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m17s17l1" n="1">
                            <mRest xml:id="mr01775"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m17s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m17s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m17s18l1" n="1">
                            <mRest xml:id="mr01776"/>
                         </layer>
-                     </staff>
-                     <dynam xml:id="d01777" staff="3" tstamp="1" place="below">p</dynam>
-                  </measure>
-                  <measure xml:id="measure-18" n="18" facs="#zone-2-11">
-                     <staff xml:id="m18s1" n="1" resp="#app-uploaded-encoding">
+                     </staff><dynam xml:id="d01777" staff="3" tstamp="1" place="below">p</dynam></measure>
+               <measure xml:id="measure-18" n="18" facs="#zone-2-11"><staff xml:id="m18s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m18s1l1" n="1">
                            <mRest xml:id="mr01778"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m18s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m18s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m18s2l1" n="1">
                            <mRest xml:id="mr01779"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m18s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m18s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m18s3l1" n="1">
                            <note xml:id="n01780" pname="a" oct="4" dur="4"/>
                            <note xml:id="n01781" pname="g" oct="4" accid.ges="s" dur="4"/>
                            <note xml:id="n01782" pname="f" oct="4" accid.ges="s" dur="4"/>
                            <note xml:id="n01783" pname="e" oct="4" dur="4"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m18s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m18s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m18s4l1" n="1">
                            <mRest xml:id="mr01784"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m18s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m18s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m18s5l1" n="1">
                            <chord xml:id="c01787" dur="4">
                               <note xml:id="n01785" pname="b" oct="3"/>
@@ -3782,58 +3677,47 @@
                               <note xml:id="n01795" pname="d" oct="4"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m18s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m18s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m18s6l1" n="1">
                            <mRest xml:id="mr01797"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m18s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m18s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m18s7l1" n="1">
                            <mRest xml:id="mr01798"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m18s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m18s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m18s8l1" n="1">
                            <mRest xml:id="mr01799"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m18s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m18s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m18s9l1" n="1">
                            <mRest xml:id="mr01800"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m18s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m18s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m18s10l1" n="1">
                            <mRest xml:id="mr01801"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m18s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m18s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m18s11l1" n="1">
                            <mRest xml:id="mr01802"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m18s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m18s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m18s12l1" n="1">
                            <mRest xml:id="mr01803"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m18s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m18s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m18s13l1" n="1">
                            <mRest xml:id="mr01804"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m18s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m18s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m18s14l1" n="1">
                            <mRest xml:id="mr01805"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m18s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m18s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m18s15l1" n="1">
                            <mRest xml:id="mr01806"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m18s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m18s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m18s16l1" n="1">
                            <chord xml:id="c01809" dur="4">
                               <note xml:id="n01807" pname="b" oct="3"/>
@@ -3852,91 +3736,73 @@
                               <note xml:id="n01817" pname="d" oct="4"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m18s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m18s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m18s17l1" n="1">
                            <mRest xml:id="mr01819"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m18s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m18s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m18s18l1" n="1">
                            <mRest xml:id="mr01820"/>
                         </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-19" n="19" facs="#zone-2-12">
-                     <staff xml:id="m19s1" n="1" resp="#app-uploaded-encoding">
+                     </staff></measure>
+               <measure xml:id="measure-19" n="19" facs="#zone-2-12"><staff xml:id="m19s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m19s1l1" n="1">
                            <mRest xml:id="mr01821"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m19s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m19s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m19s2l1" n="1">
                            <mRest xml:id="mr01822"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m19s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m19s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m19s3l1" n="1">
                            <mRest xml:id="mr01823"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m19s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m19s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m19s4l1" n="1">
                            <mRest xml:id="mr01824"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m19s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m19s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m19s5l1" n="1">
                            <mRest xml:id="mr01825"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m19s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m19s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m19s6l1" n="1">
                            <note xml:id="n01826" pname="b" oct="4" tie="i" dur="1"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m19s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m19s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m19s7l1" n="1">
                            <mRest xml:id="mr01827"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m19s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m19s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m19s8l1" n="1">
                            <mRest xml:id="mr01828"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m19s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m19s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m19s9l1" n="1">
                            <mRest xml:id="mr01829"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m19s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m19s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m19s10l1" n="1">
                            <mRest xml:id="mr01830"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m19s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m19s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m19s11l1" n="1">
                            <mRest xml:id="mr01831"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m19s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m19s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m19s12l1" n="1">
                            <mRest xml:id="mr01832"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m19s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m19s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m19s13l1" n="1">
                            <mRest xml:id="mr01833"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m19s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m19s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m19s14l1" n="1">
                            <note xml:id="n01834" pname="c" oct="5" accid.ges="s" dur="2"/>
                            <note xml:id="n01835" pname="c" oct="5" accid="n" dur="2"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m19s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m19s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m19s15l1" n="1">
                            <rest xml:id="r01836" dur="8"/>
                            <beam xml:id="b01837">
@@ -3951,8 +3817,7 @@
                            </beam>
                            <rest xml:id="r01845" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m19s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m19s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m19s16l1" n="1">
                            <rest xml:id="r01846" dur="8"/>
                            <beam xml:id="b01847">
@@ -3967,8 +3832,7 @@
                            </beam>
                            <rest xml:id="r01855" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m19s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m19s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m19s17l1" n="1">
                            <beam xml:id="b01856">
                               <note xml:id="n01857" pname="a" oct="2" dur="8"/>
@@ -3983,41 +3847,27 @@
                            </beam>
                            <rest xml:id="r01865" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m19s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m19s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m19s18l1" n="1">
                            <note xml:id="n01866" pname="a" oct="2" dur="4"/>
                            <rest xml:id="r01867" dur="4"/>
                            <note xml:id="n01868" pname="a" oct="2" dur="4"/>
                            <rest xml:id="r01869" dur="4"/>
                         </layer>
-                     </staff>
-                     <dynam xml:id="d01870" staff="6" tstamp="1" place="below">p</dynam>
-                     <dynam xml:id="d01871" staff="14" tstamp="1" place="below">p</dynam>
-                     <dynam xml:id="d01872" staff="15" tstamp="1.5" place="below">p</dynam>
-                     <dynam xml:id="d01873" staff="16" tstamp="1.5" place="below">p</dynam>
-                     <dynam xml:id="d01874" staff="17" tstamp="1" place="below">p</dynam>
-                     <dynam xml:id="d01875" staff="18" tstamp="1" place="below">p</dynam>
-                     <dir xml:id="dir01876" staff="17" tstamp="1" place="above">pizz.</dir>
-                     <dir xml:id="dir01877" staff="18" tstamp="1" place="above">pizz.</dir>
-                  </measure>
-                  <measure xml:id="measure-20" n="20" facs="#zone-2-13">
-                     <staff xml:id="m20s1" n="1" resp="#app-uploaded-encoding">
+                     </staff><dynam xml:id="d01870" staff="6" tstamp="1" place="below">p</dynam><dynam xml:id="d01871" staff="14" tstamp="1" place="below">p</dynam><dynam xml:id="d01872" staff="15" tstamp="1.5" place="below">p</dynam><dynam xml:id="d01873" staff="16" tstamp="1.5" place="below">p</dynam><dynam xml:id="d01874" staff="17" tstamp="1" place="below">p</dynam><dynam xml:id="d01875" staff="18" tstamp="1" place="below">p</dynam><dir xml:id="dir01876" staff="17" tstamp="1" place="above">pizz.</dir><dir xml:id="dir01877" staff="18" tstamp="1" place="above">pizz.</dir></measure>
+               <measure xml:id="measure-20" n="20" facs="#zone-2-13"><staff xml:id="m20s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m20s1l1" n="1">
                            <mRest xml:id="mr01878"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m20s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m20s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m20s2l1" n="1">
                            <mRest xml:id="mr01879"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m20s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m20s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m20s3l1" n="1">
                            <mRest xml:id="mr01880"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m20s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m20s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m20s4l1" n="1">
                            <chord xml:id="c01883" dur="2">
                               <note xml:id="n01881" pname="g" oct="4"/>
@@ -4028,55 +3878,45 @@
                               <note xml:id="n01885" pname="b" oct="4" accid.ges="f"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m20s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m20s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m20s5l1" n="1">
                            <mRest xml:id="mr01887"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m20s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m20s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m20s6l1" n="1">
                            <note xml:id="n01888" pname="b" oct="4" tie="t" dur="4"/>
                            <rest xml:id="r01889" dur="4"/>
                            <rest xml:id="r01890" dur="2"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m20s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m20s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m20s7l1" n="1">
                            <mRest xml:id="mr01891"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m20s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m20s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m20s8l1" n="1">
                            <mRest xml:id="mr01892"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m20s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m20s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m20s9l1" n="1">
                            <mRest xml:id="mr01893"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m20s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m20s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m20s10l1" n="1">
                            <mRest xml:id="mr01894"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m20s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m20s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m20s11l1" n="1">
                            <mRest xml:id="mr01895"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m20s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m20s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m20s12l1" n="1">
                            <mRest xml:id="mr01896"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m20s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m20s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m20s13l1" n="1">
                            <mRest xml:id="mr01897"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m20s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m20s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m20s14l1" n="1">
                            <beam xml:id="b01898">
                               <note xml:id="n01899" pname="c" oct="5" accid.ges="n" dur="8"/>
@@ -4091,8 +3931,7 @@
                               <note xml:id="n01907" pname="e" oct="5" dur="8"/>
                            </beam>
                         </layer>
-                     </staff>
-                     <staff xml:id="m20s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m20s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m20s15l1" n="1">
                            <rest xml:id="r01908" dur="8"/>
                            <beam xml:id="b01909">
@@ -4107,8 +3946,7 @@
                            </beam>
                            <rest xml:id="r01917" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m20s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m20s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m20s16l1" n="1">
                            <rest xml:id="r01918" dur="8"/>
                            <beam xml:id="b01919">
@@ -4123,8 +3961,7 @@
                            </beam>
                            <rest xml:id="r01927" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m20s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m20s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m20s17l1" n="1">
                            <beam xml:id="b01928">
                               <note xml:id="n01929" pname="g" oct="2" accid="n" dur="8"/>
@@ -4139,98 +3976,80 @@
                            </beam>
                            <rest xml:id="r01937" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m20s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m20s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m20s18l1" n="1">
                            <note xml:id="n01938" pname="g" oct="2" accid="n" dur="4"/>
                            <rest xml:id="r01939" dur="4"/>
                            <note xml:id="n01940" pname="g" oct="2" accid.ges="n" dur="4"/>
                            <rest xml:id="r01941" dur="4"/>
                         </layer>
-                     </staff>
-                     <dynam xml:id="d01942" staff="4" tstamp="1" place="below">p</dynam>
-                  </measure>
-                  <measure xml:id="measure-21" n="21" facs="#zone-2-14">
-                     <staff xml:id="m21s1" n="1" resp="#app-uploaded-encoding">
+                     </staff><dynam xml:id="d01942" staff="4" tstamp="1" place="below">p</dynam></measure>
+               <measure xml:id="measure-21" n="21" facs="#zone-2-14"><staff xml:id="m21s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m21s1l1" n="1">
                            <mRest xml:id="mr01943"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m21s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m21s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m21s2l1" n="1">
                            <mRest xml:id="mr01944"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m21s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m21s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m21s3l1" n="1">
                            <mRest xml:id="mr01945"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m21s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m21s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m21s4l1" n="1">
                            <chord xml:id="c01948" dur="1">
                               <note xml:id="n01946" pname="f" oct="4"/>
                               <note xml:id="n01947" pname="a" oct="4" accid="f"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m21s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m21s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m21s5l1" n="1">
                            <mRest xml:id="mr01949"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m21s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m21s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m21s6l1" n="1">
                            <chord xml:id="c01952" dur="1">
                               <note xml:id="n01950" pname="f" oct="4" accid="s"/>
                               <note xml:id="n01951" pname="d" oct="5"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m21s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m21s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m21s7l1" n="1">
                            <mRest xml:id="mr01953"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m21s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m21s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m21s8l1" n="1">
                            <mRest xml:id="mr01954"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m21s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m21s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m21s9l1" n="1">
                            <mRest xml:id="mr01955"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m21s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m21s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m21s10l1" n="1">
                            <mRest xml:id="mr01956"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m21s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m21s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m21s11l1" n="1">
                            <mRest xml:id="mr01957"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m21s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m21s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m21s12l1" n="1">
                            <mRest xml:id="mr01958"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m21s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m21s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m21s13l1" n="1">
                            <mRest xml:id="mr01959"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m21s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m21s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m21s14l1" n="1">
                            <note xml:id="n01960" pname="a" oct="5" dur="2"/>
                            <note xml:id="n01961" pname="a" oct="5" dur="4"/>
                            <note xml:id="n01962" pname="g" oct="5" accid="n" dur="8" dots="1"/>
                            <note xml:id="n01963" pname="f" oct="5" accid="n" dur="16"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m21s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m21s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m21s15l1" n="1">
                            <rest xml:id="r01964" dur="8"/>
                            <beam xml:id="b01965">
@@ -4245,8 +4064,7 @@
                            </beam>
                            <rest xml:id="r01973" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m21s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m21s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m21s16l1" n="1">
                            <rest xml:id="r01974" dur="8"/>
                            <beam xml:id="b01975">
@@ -4273,8 +4091,7 @@
                            </beam>
                            <rest xml:id="r01991" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m21s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m21s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m21s17l1" n="1">
                            <beam xml:id="b01992">
                               <note xml:id="n01993" pname="g" oct="2" accid="n" dur="8"/>
@@ -4289,35 +4106,27 @@
                            </beam>
                            <rest xml:id="r02001" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m21s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m21s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m21s18l1" n="1">
                            <note xml:id="n02002" pname="g" oct="2" accid="n" dur="4"/>
                            <rest xml:id="r02003" dur="4"/>
                            <note xml:id="n02004" pname="g" oct="2" accid.ges="n" dur="4"/>
                            <rest xml:id="r02005" dur="4"/>
                         </layer>
-                     </staff>
-                     <dynam xml:id="d02006" staff="4" tstamp="1" place="below">fz</dynam>
-                     <dynam xml:id="d02007" staff="6" tstamp="1" place="below">fz</dynam>
-                  </measure>
-                  <measure xml:id="measure-22" n="22" facs="#zone-2-15">
-                     <staff xml:id="m22s1" n="1" resp="#app-uploaded-encoding">
+                     </staff><dynam xml:id="d02006" staff="4" tstamp="1" place="below">fz</dynam><dynam xml:id="d02007" staff="6" tstamp="1" place="below">fz</dynam></measure>
+               <measure xml:id="measure-22" n="22" facs="#zone-2-15"><staff xml:id="m22s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m22s1l1" n="1">
                            <mRest xml:id="mr02008"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m22s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m22s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m22s2l1" n="1">
                            <mRest xml:id="mr02009"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m22s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m22s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m22s3l1" n="1">
                            <mRest xml:id="mr02010"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m22s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m22s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m22s4l1" n="1">
                            <chord xml:id="c02013" dur="4">
                               <note xml:id="n02011" pname="f" oct="4"/>
@@ -4326,13 +4135,11 @@
                            <rest xml:id="r02014" dur="4"/>
                            <rest xml:id="r02015" dur="2"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m22s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m22s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m22s5l1" n="1">
                            <mRest xml:id="mr02016"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m22s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m22s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m22s6l1" n="1">
                            <chord xml:id="c02019" dur="4">
                               <note xml:id="n02017" pname="a" oct="4"/>
@@ -4341,48 +4148,39 @@
                            <rest xml:id="r02020" dur="4"/>
                            <rest xml:id="r02021" dur="2"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m22s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m22s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m22s7l1" n="1">
                            <mRest xml:id="mr02022"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m22s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m22s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m22s8l1" n="1">
                            <mRest xml:id="mr02023"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m22s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m22s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m22s9l1" n="1">
                            <mRest xml:id="mr02024"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m22s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m22s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m22s10l1" n="1">
                            <mRest xml:id="mr02025"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m22s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m22s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m22s11l1" n="1">
                            <mRest xml:id="mr02026"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m22s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m22s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m22s12l1" n="1">
                            <mRest xml:id="mr02027"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m22s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m22s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m22s13l1" n="1">
                            <mRest xml:id="mr02028"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m22s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m22s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m22s14l1" n="1">
                            <note xml:id="n02029" pname="e" oct="5" dur="1"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m22s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m22s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m22s15l1" n="1">
                            <beam xml:id="b02030">
                               <note xml:id="n02031" pname="e" oct="4" dur="8" artic="stacc"/>
@@ -4397,8 +4195,7 @@
                               <note xml:id="n02039" pname="e" oct="4" dur="8" artic="stacc"/>
                            </beam>
                         </layer>
-                     </staff>
-                     <staff xml:id="m22s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m22s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m22s16l1" n="1">
                            <chord xml:id="c02042" dur="4">
                               <note xml:id="n02040" pname="b" oct="3"/>
@@ -4407,56 +4204,46 @@
                            <rest xml:id="r02043" dur="4"/>
                            <rest xml:id="r02044" dur="2"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m22s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m22s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m22s17l1" n="1">
                            <note xml:id="n02045" pname="g" oct="2" accid="s" dur="4"/>
                            <rest xml:id="r02046" dur="4"/>
                            <rest xml:id="r02047" dur="2"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m22s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m22s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m22s18l1" n="1">
                            <note xml:id="n02048" pname="g" oct="2" accid="s" dur="4"/>
                            <rest xml:id="r02049" dur="4"/>
                            <rest xml:id="r02050" dur="2"/>
                         </layer>
-                     </staff>
-                     <dynam xml:id="d02051" staff="15" tstamp="1" place="below">pp</dynam>
-                  </measure>
-                  <measure xml:id="measure-23" n="23" facs="#zone-2-16">
-                     <staff xml:id="m23s1" n="1" resp="#app-uploaded-encoding">
+                     </staff><dynam xml:id="d02051" staff="15" tstamp="1" place="below">pp</dynam></measure>
+               <measure xml:id="measure-23" n="23" facs="#zone-2-16"><staff xml:id="m23s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m23s1l1" n="1">
                            <note xml:id="n02052" pname="e" oct="6" dur="4" artic="acc"/>
                            <note xml:id="n02053" pname="e" oct="6" accid="s" dur="4" artic="acc"/>
                            <note xml:id="n02054" pname="f" oct="6" accid.ges="s" dur="4" dots="1" artic="acc"/>
                            <note xml:id="n02055" pname="e" oct="5" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m23s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m23s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m23s2l1" n="1">
                            <mRest xml:id="mr02056"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m23s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m23s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m23s3l1" n="1">
                            <note xml:id="n02057" pname="e" oct="5" dur="4" artic="acc"/>
                            <note xml:id="n02058" pname="e" oct="5" accid="s" dur="4" artic="acc"/>
                            <note xml:id="n02059" pname="f" oct="5" accid.ges="s" dur="4" dots="1" artic="acc"/>
                            <note xml:id="n02060" pname="e" oct="4" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m23s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m23s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m23s4l1" n="1">
                            <mRest xml:id="mr02061"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m23s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m23s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m23s5l1" n="1">
                            <mRest xml:id="mr02062"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m23s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m23s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m23s6l1" n="1">
                            <rest xml:id="r02063" dur="2"/>
                            <rest xml:id="r02064" dur="4"/>
@@ -4466,51 +4253,42 @@
                         <layer xml:id="m23s6l2" n="2">
                            <note xml:id="n02067" pname="a" oct="4" dur="1"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m23s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m23s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m23s7l1" n="1">
                            <mRest xml:id="mr02068"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m23s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m23s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m23s8l1" n="1">
                            <mRest xml:id="mr02069"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m23s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m23s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m23s9l1" n="1">
                            <mRest xml:id="mr02070"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m23s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m23s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m23s10l1" n="1">
                            <mRest xml:id="mr02071"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m23s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m23s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m23s11l1" n="1">
                            <mRest xml:id="mr02072"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m23s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m23s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m23s12l1" n="1">
                            <mRest xml:id="mr02073"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m23s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m23s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m23s13l1" n="1">
                            <mRest xml:id="mr02074"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m23s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m23s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m23s14l1" n="1">
                            <note xml:id="n02075" pname="e" oct="5" dur="4" artic="acc"/>
                            <note xml:id="n02076" pname="e" oct="5" accid="s" dur="4" artic="acc"/>
                            <note xml:id="n02077" pname="f" oct="5" accid.ges="s" dur="4" dots="1" artic="acc"/>
                            <note xml:id="n02078" pname="a" oct="4" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m23s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m23s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m23s15l1" n="1">
                            <rest xml:id="r02079" dur="8"/>
                            <chord xml:id="c02082" dur="8">
@@ -4533,8 +4311,7 @@
                               <note xml:id="n02093" pname="b" oct="4"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m23s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m23s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m23s16l1" n="1">
                            <rest xml:id="r02095" dur="8"/>
                            <note xml:id="n02096" pname="e" oct="4" dur="8"/>
@@ -4545,65 +4322,50 @@
                            <rest xml:id="r02101" dur="8"/>
                            <note xml:id="n02102" pname="e" oct="4" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m23s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m23s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m23s17l1" n="1">
                            <note xml:id="n02103" pname="d" oct="4" dur="4"/>
                            <note xml:id="n02104" pname="b" oct="3" dur="4"/>
                            <note xml:id="n02105" pname="g" oct="3" accid.ges="s" dur="4"/>
                            <note xml:id="n02106" pname="e" oct="3" dur="4"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m23s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m23s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m23s18l1" n="1">
                            <mRest xml:id="mr02107"/>
                         </layer>
-                     </staff>
-                     <dynam xml:id="d02108" staff="1" tstamp="1" place="below">p</dynam>
-                     <dynam xml:id="d02109" staff="3" tstamp="1" place="below">p</dynam>
-                     <dynam xml:id="d02110" staff="14" tstamp="1" place="below">p</dynam>
-                     <dynam xml:id="d02111" staff="15" tstamp="1.5" place="below">p</dynam>
-                     <dynam xml:id="d02112" staff="16" tstamp="1.5" place="below">p</dynam>
-                     <dynam xml:id="d02113" staff="17" tstamp="1" place="below">p</dynam>
-                  </measure>
-                  <pb xml:id="pb-3" n="3" facs="#surface-3"/>
-                  <measure xml:id="measure-24" n="24" facs="#zone-3-1">
-                     <staff xml:id="m24s1" n="1" resp="#app-uploaded-encoding">
+                     </staff><dynam xml:id="d02108" staff="1" tstamp="1" place="below">p</dynam><dynam xml:id="d02109" staff="3" tstamp="1" place="below">p</dynam><dynam xml:id="d02110" staff="14" tstamp="1" place="below">p</dynam><dynam xml:id="d02111" staff="15" tstamp="1.5" place="below">p</dynam><dynam xml:id="d02112" staff="16" tstamp="1.5" place="below">p</dynam><dynam xml:id="d02113" staff="17" tstamp="1" place="below">p</dynam></measure>
+               <pb xml:id="pb-3" n="3" facs="#surface-3"/>
+               <measure xml:id="measure-24" n="24" facs="#zone-3-1"><staff xml:id="m24s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m24s1l1" n="1">
                            <note xml:id="n02115" pname="e" oct="5" dur="4"/>
                            <rest xml:id="r02116" dur="4"/>
                            <rest xml:id="r02117" dur="2"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m24s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m24s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m24s2l1" n="1">
                            <mRest xml:id="mr02118"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m24s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m24s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m24s3l1" n="1">
                            <note xml:id="n02119" pname="e" oct="4" dur="4"/>
                            <rest xml:id="r02120" dur="4"/>
                            <rest xml:id="r02121" dur="2"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m24s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m24s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m24s4l1" n="1">
                            <chord xml:id="c02124" dur="1">
                               <note xml:id="n02122" pname="c" oct="4" tie="i"/>
                               <note xml:id="n02123" pname="e" oct="4" tie="i"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m24s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m24s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m24s5l1" n="1">
                            <note xml:id="n02125" pname="d" oct="3" dur="4"/>
                            <note xml:id="n02126" pname="b" oct="2" dur="4"/>
                            <note xml:id="n02127" pname="a" oct="2" dur="4"/>
                            <note xml:id="n02128" pname="g" oct="2" accid.ges="s" dur="4"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m24s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m24s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m24s6l1" n="1">
                            <note xml:id="n02129" pname="e" oct="5" dur="4"/>
                            <note xml:id="n02130" pname="d" oct="5" accid="s" dur="4"/>
@@ -4614,51 +4376,42 @@
                            <note xml:id="n02133" pname="a" oct="4" dur="2"/>
                            <note xml:id="n02134" pname="a" oct="4" dur="2"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m24s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m24s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m24s7l1" n="1">
                            <mRest xml:id="mr02135"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m24s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m24s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m24s8l1" n="1">
                            <mRest xml:id="mr02136"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m24s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m24s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m24s9l1" n="1">
                            <mRest xml:id="mr02137"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m24s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m24s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m24s10l1" n="1">
                            <mRest xml:id="mr02138"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m24s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m24s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m24s11l1" n="1">
                            <mRest xml:id="mr02139"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m24s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m24s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m24s12l1" n="1">
                            <mRest xml:id="mr02140"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m24s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m24s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m24s13l1" n="1">
                            <mRest xml:id="mr02141"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m24s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m24s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m24s14l1" n="1">
                            <note xml:id="n02142" pname="a" oct="4" dur="4"/>
                            <note xml:id="n02143" pname="g" oct="4" accid.ges="s" dur="4"/>
                            <note xml:id="n02144" pname="f" oct="4" accid.ges="s" dur="4"/>
                            <note xml:id="n02145" pname="e" oct="4" dur="4"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m24s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m24s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m24s15l1" n="1">
                            <rest xml:id="r02146" dur="8"/>
                            <note xml:id="n02147" pname="d" oct="4" dur="8"/>
@@ -4669,8 +4422,7 @@
                            <rest xml:id="r02152" dur="8"/>
                            <note xml:id="n02153" pname="d" oct="4" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m24s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m24s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m24s16l1" n="1">
                            <rest xml:id="r02154" dur="8"/>
                            <note xml:id="n02155" pname="b" oct="3" dur="8"/>
@@ -4681,46 +4433,37 @@
                            <rest xml:id="r02160" dur="8"/>
                            <note xml:id="n02161" pname="b" oct="3" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m24s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m24s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m24s17l1" n="1">
                            <note xml:id="n02162" pname="d" oct="3" dur="4"/>
                            <note xml:id="n02163" pname="b" oct="2" dur="4"/>
                            <note xml:id="n02164" pname="a" oct="2" dur="4"/>
                            <note xml:id="n02165" pname="g" oct="2" accid.ges="s" dur="4"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m24s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m24s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m24s18l1" n="1">
                            <mRest xml:id="mr02166"/>
                         </layer>
-                     </staff>
-                     <dynam xml:id="d02167" staff="4" tstamp="1" place="below">p</dynam>
-                     <dynam xml:id="d02168" staff="5" tstamp="1" place="below">p</dynam>
-                  </measure>
-                  <measure xml:id="measure-25" n="25" facs="#zone-3-2">
-                     <staff xml:id="m25s1" n="1" resp="#app-uploaded-encoding">
+                     </staff><dynam xml:id="d02167" staff="4" tstamp="1" place="below">p</dynam><dynam xml:id="d02168" staff="5" tstamp="1" place="below">p</dynam></measure>
+               <measure xml:id="measure-25" n="25" facs="#zone-3-2"><staff xml:id="m25s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m25s1l1" n="1">
                            <note xml:id="n02169" pname="e" oct="6" dur="4" artic="acc"/>
                            <note xml:id="n02170" pname="e" oct="6" accid="s" dur="4" artic="acc"/>
                            <note xml:id="n02171" pname="f" oct="6" accid.ges="s" dur="4" dots="1" artic="acc"/>
                            <note xml:id="n02172" pname="a" oct="5" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m25s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m25s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m25s2l1" n="1">
                            <mRest xml:id="mr02173"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m25s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m25s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m25s3l1" n="1">
                            <note xml:id="n02174" pname="e" oct="5" dur="4" artic="acc"/>
                            <note xml:id="n02175" pname="e" oct="5" accid="s" dur="4" artic="acc"/>
                            <note xml:id="n02176" pname="f" oct="5" accid.ges="s" dur="4" dots="1" artic="acc"/>
                            <note xml:id="n02177" pname="a" oct="4" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m25s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m25s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m25s4l1" n="1">
                            <chord xml:id="c02180" dur="4">
                               <note xml:id="n02178" pname="c" oct="4" tie="t"/>
@@ -4729,13 +4472,11 @@
                            <rest xml:id="r02181" dur="4"/>
                            <rest xml:id="r02182" dur="2"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m25s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m25s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m25s5l1" n="1">
                            <mRest xml:id="mr02183"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m25s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m25s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m25s6l1" n="1">
                            <rest xml:id="r02184" dur="2"/>
                            <rest xml:id="r02185" dur="4"/>
@@ -4745,51 +4486,42 @@
                         <layer xml:id="m25s6l2" n="2">
                            <note xml:id="n02188" pname="g" oct="4" accid="s" dur="1"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m25s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m25s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m25s7l1" n="1">
                            <mRest xml:id="mr02189"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m25s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m25s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m25s8l1" n="1">
                            <mRest xml:id="mr02190"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m25s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m25s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m25s9l1" n="1">
                            <mRest xml:id="mr02191"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m25s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m25s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m25s10l1" n="1">
                            <mRest xml:id="mr02192"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m25s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m25s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m25s11l1" n="1">
                            <mRest xml:id="mr02193"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m25s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m25s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m25s12l1" n="1">
                            <mRest xml:id="mr02194"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m25s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m25s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m25s13l1" n="1">
                            <mRest xml:id="mr02195"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m25s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m25s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m25s14l1" n="1">
                            <note xml:id="n02196" pname="e" oct="5" dur="4" artic="acc"/>
                            <note xml:id="n02197" pname="e" oct="5" accid="s" dur="4" artic="acc"/>
                            <note xml:id="n02198" pname="f" oct="5" accid.ges="s" dur="4" dots="1" artic="acc"/>
                            <note xml:id="n02199" pname="a" oct="4" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m25s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m25s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m25s15l1" n="1">
                            <rest xml:id="r02200" dur="8"/>
                            <chord xml:id="c02203" dur="8">
@@ -4812,8 +4544,7 @@
                               <note xml:id="n02214" pname="e" oct="4"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m25s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m25s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m25s16l1" n="1">
                            <rest xml:id="r02216" dur="8"/>
                            <note xml:id="n02217" pname="a" oct="3" dur="8"/>
@@ -4824,58 +4555,49 @@
                            <rest xml:id="r02222" dur="8"/>
                            <note xml:id="n02223" pname="a" oct="3" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m25s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m25s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m25s17l1" n="1">
                            <note xml:id="n02224" pname="a" oct="2" dur="4"/>
                            <note xml:id="n02225" pname="a" oct="3" dur="4"/>
                            <note xml:id="n02226" pname="e" oct="3" dur="4"/>
                            <note xml:id="n02227" pname="c" oct="3" accid.ges="s" dur="4"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m25s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m25s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m25s18l1" n="1">
                            <mRest xml:id="mr02228"/>
                         </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-26" n="26" facs="#zone-3-3">
-                     <staff xml:id="m26s1" n="1" resp="#app-uploaded-encoding">
+                     </staff></measure>
+               <measure xml:id="measure-26" n="26" facs="#zone-3-3"><staff xml:id="m26s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m26s1l1" n="1">
                            <note xml:id="n02229" pname="a" oct="5" dur="4"/>
                            <rest xml:id="r02230" dur="4"/>
                            <rest xml:id="r02231" dur="2"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m26s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m26s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m26s2l1" n="1">
                            <mRest xml:id="mr02232"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m26s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m26s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m26s3l1" n="1">
                            <note xml:id="n02233" pname="a" oct="4" dur="4"/>
                            <rest xml:id="r02234" dur="4"/>
                            <rest xml:id="r02235" dur="2"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m26s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m26s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m26s4l1" n="1">
                            <note xml:id="n02236" pname="e" oct="4" dur="4"/>
                            <note xml:id="n02237" pname="f" oct="4" dur="4"/>
                            <note xml:id="n02238" pname="f" oct="4" accid="s" dur="4"/>
                            <note xml:id="n02239" pname="g" oct="4" dur="4"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m26s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m26s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m26s5l1" n="1">
                            <note xml:id="n02240" pname="a" oct="2" dur="4"/>
                            <note xml:id="n02241" pname="b" oct="2" dur="4"/>
                            <note xml:id="n02242" pname="c" oct="3" accid="n" dur="4"/>
                            <note xml:id="n02243" pname="c" oct="3" accid="s" dur="4"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m26s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m26s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m26s6l1" n="1">
                            <note xml:id="n02244" pname="e" oct="5" dur="4"/>
                            <note xml:id="n02245" pname="d" oct="5" accid="s" dur="4"/>
@@ -4886,51 +4608,42 @@
                            <note xml:id="n02248" pname="e" oct="4" dur="2"/>
                            <note xml:id="n02249" pname="e" oct="4" dur="2"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m26s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m26s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m26s7l1" n="1">
                            <mRest xml:id="mr02250"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m26s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m26s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m26s8l1" n="1">
                            <mRest xml:id="mr02251"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m26s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m26s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m26s9l1" n="1">
                            <mRest xml:id="mr02252"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m26s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m26s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m26s10l1" n="1">
                            <mRest xml:id="mr02253"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m26s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m26s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m26s11l1" n="1">
                            <mRest xml:id="mr02254"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m26s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m26s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m26s12l1" n="1">
                            <mRest xml:id="mr02255"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m26s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m26s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m26s13l1" n="1">
                            <mRest xml:id="mr02256"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m26s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m26s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m26s14l1" n="1">
                            <note xml:id="n02257" pname="a" oct="4" dur="4"/>
                            <note xml:id="n02258" pname="g" oct="4" accid.ges="s" dur="4"/>
                            <note xml:id="n02259" pname="f" oct="4" accid.ges="s" dur="4"/>
                            <note xml:id="n02260" pname="e" oct="4" dur="4"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m26s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m26s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m26s15l1" n="1">
                            <rest xml:id="r02261" dur="8"/>
                            <chord xml:id="c02264" dur="8">
@@ -4944,8 +4657,7 @@
                            <rest xml:id="r02269" dur="8"/>
                            <note xml:id="n02270" pname="e" oct="4" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m26s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m26s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m26s16l1" n="1">
                            <rest xml:id="r02271" dur="8"/>
                            <note xml:id="n02272" pname="c" oct="4" accid.ges="s" dur="8"/>
@@ -4956,94 +4668,77 @@
                            <rest xml:id="r02277" dur="8"/>
                            <note xml:id="n02278" pname="a" oct="3" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m26s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m26s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m26s17l1" n="1">
                            <note xml:id="n02279" pname="a" oct="2" dur="4"/>
                            <note xml:id="n02280" pname="b" oct="2" dur="4"/>
                            <note xml:id="n02281" pname="c" oct="3" accid="n" dur="4"/>
                            <note xml:id="n02282" pname="c" oct="3" accid="s" dur="4"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m26s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m26s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m26s18l1" n="1">
                            <mRest xml:id="mr02283"/>
                         </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-27" n="27" facs="#zone-3-4">
-                     <staff xml:id="m27s1" n="1" resp="#app-uploaded-encoding">
+                     </staff></measure>
+               <measure xml:id="measure-27" n="27" facs="#zone-3-4"><staff xml:id="m27s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m27s1l1" n="1">
                            <mRest xml:id="mr02284"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m27s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m27s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m27s2l1" n="1">
                            <mRest xml:id="mr02285"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m27s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m27s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m27s3l1" n="1">
                            <note xml:id="n02286" pname="c" oct="5" accid.ges="s" tie="i" dur="2"/>
                            <note xml:id="n02287" pname="c" oct="5" accid.ges="s" tie="t" dur="8"/>
                            <rest xml:id="r02288" dur="8"/>
                            <rest xml:id="r02289" dur="4"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m27s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m27s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m27s4l1" n="1">
                            <chord xml:id="c02292" dur="1">
                               <note xml:id="n02290" pname="e" oct="4" tie="i"/>
                               <note xml:id="n02291" pname="g" oct="4" tie="i"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m27s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m27s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m27s5l1" n="1">
                            <mRest xml:id="mr02293"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m27s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m27s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m27s6l1" n="1">
                            <mRest xml:id="mr02294"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m27s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m27s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m27s7l1" n="1">
                            <mRest xml:id="mr02295"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m27s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m27s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m27s8l1" n="1">
                            <mRest xml:id="mr02296"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m27s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m27s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m27s9l1" n="1">
                            <mRest xml:id="mr02297"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m27s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m27s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m27s10l1" n="1">
                            <mRest xml:id="mr02298"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m27s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m27s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m27s11l1" n="1">
                            <mRest xml:id="mr02299"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m27s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m27s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m27s12l1" n="1">
                            <mRest xml:id="mr02300"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m27s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m27s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m27s13l1" n="1">
                            <mRest xml:id="mr02301"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m27s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m27s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m27s14l1" n="1">
                            <note xml:id="n02302" pname="c" oct="5" accid.ges="s" dur="2"/>
                            <note xml:id="n02303" pname="d" oct="5" accid="s" dur="8" grace="unacc" stem.mod="1slash"/>
@@ -5052,8 +4747,7 @@
                            <note xml:id="n02306" pname="g" oct="5" accid.ges="s" dur="8"/>
                            <rest xml:id="r02307" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m27s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m27s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m27s15l1" n="1">
                            <beam xml:id="b02308">
                               <note xml:id="n02309" pname="e" oct="4" dur="8"/>
@@ -5068,8 +4762,7 @@
                               <note xml:id="n02317" pname="e" oct="4" dur="8"/>
                            </beam>
                         </layer>
-                     </staff>
-                     <staff xml:id="m27s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m27s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m27s16l1" n="1">
                            <beam xml:id="b02318">
                               <note xml:id="n02319" pname="c" oct="4" accid.ges="s" dur="8"/>
@@ -5084,8 +4777,7 @@
                               <note xml:id="n02327" pname="c" oct="4" accid.ges="s" dur="8"/>
                            </beam>
                         </layer>
-                     </staff>
-                     <staff xml:id="m27s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m27s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m27s17l1" n="1">
                            <rest xml:id="r02328" dur="8"/>
                            <beam xml:id="b02329">
@@ -5097,89 +4789,70 @@
                               <note xml:id="n02333" pname="a" oct="3" dur="2" stem.mod="1slash"/>
                            </bTrem>
                         </layer>
-                     </staff>
-                     <staff xml:id="m27s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m27s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m27s18l1" n="1">
                            <mRest xml:id="mr02335"/>
                         </layer>
-                     </staff>
-                     <dynam xml:id="d02336" staff="3" tstamp="1" place="below">p</dynam>
-                     <dir xml:id="dir02337" staff="17" tstamp="1" place="above">arco</dir>
-                     <dynam xml:id="d02338" staff="17" tstamp="1.5" place="below">p</dynam>
-                  </measure>
-                  <measure xml:id="measure-28" n="28" facs="#zone-3-5">
-                     <staff xml:id="m28s1" n="1" resp="#app-uploaded-encoding">
+                     </staff><dynam xml:id="d02336" staff="3" tstamp="1" place="below">p</dynam><dir xml:id="dir02337" staff="17" tstamp="1" place="above">arco</dir><dynam xml:id="d02338" staff="17" tstamp="1.5" place="below">p</dynam></measure>
+               <measure xml:id="measure-28" n="28" facs="#zone-3-5"><staff xml:id="m28s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m28s1l1" n="1">
                            <mRest xml:id="mr02339"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m28s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m28s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m28s2l1" n="1">
                            <mRest xml:id="mr02340"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m28s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m28s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m28s3l1" n="1">
                            <note xml:id="n02341" pname="c" oct="5" accid.ges="s" tie="i" dur="2"/>
                            <note xml:id="n02342" pname="c" oct="5" accid.ges="s" tie="t" dur="8"/>
                            <rest xml:id="r02343" dur="8"/>
                            <rest xml:id="r02344" dur="4"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m28s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m28s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m28s4l1" n="1">
                            <chord xml:id="c02347" dur="1">
                               <note xml:id="n02345" pname="e" oct="4" tie="m"/>
                               <note xml:id="n02346" pname="g" oct="4" tie="t"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m28s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m28s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m28s5l1" n="1">
                            <mRest xml:id="mr02348"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m28s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m28s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m28s6l1" n="1">
                            <mRest xml:id="mr02349"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m28s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m28s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m28s7l1" n="1">
                            <mRest xml:id="mr02350"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m28s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m28s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m28s8l1" n="1">
                            <mRest xml:id="mr02351"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m28s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m28s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m28s9l1" n="1">
                            <mRest xml:id="mr02352"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m28s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m28s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m28s10l1" n="1">
                            <mRest xml:id="mr02353"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m28s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m28s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m28s11l1" n="1">
                            <mRest xml:id="mr02354"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m28s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m28s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m28s12l1" n="1">
                            <mRest xml:id="mr02355"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m28s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m28s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m28s13l1" n="1">
                            <mRest xml:id="mr02356"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m28s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m28s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m28s14l1" n="1">
                            <note xml:id="n02357" pname="c" oct="5" accid.ges="s" dur="2"/>
                            <note xml:id="n02358" pname="d" oct="5" accid="s" dur="8" grace="unacc" stem.mod="1slash"/>
@@ -5188,8 +4861,7 @@
                            <note xml:id="n02361" pname="b" oct="5" dur="8"/>
                            <rest xml:id="r02362" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m28s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m28s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m28s15l1" n="1">
                            <bTrem xml:id="bt02364" unitdur="8">
                               <note xml:id="n02363" pname="e" oct="4" dur="2" stem.mod="1slash"/>
@@ -5198,8 +4870,7 @@
                               <note xml:id="n02365" pname="e" oct="4" dur="2" stem.mod="1slash"/>
                            </bTrem>
                         </layer>
-                     </staff>
-                     <staff xml:id="m28s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m28s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m28s16l1" n="1">
                            <bTrem xml:id="bt02368" unitdur="8">
                               <note xml:id="n02367" pname="c" oct="4" accid.ges="s" dur="2" stem.mod="1slash"/>
@@ -5208,8 +4879,7 @@
                               <note xml:id="n02369" pname="c" oct="4" accid.ges="s" dur="2" stem.mod="1slash"/>
                            </bTrem>
                         </layer>
-                     </staff>
-                     <staff xml:id="m28s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m28s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m28s17l1" n="1">
                            <bTrem xml:id="bt02372" unitdur="8">
                               <note xml:id="n02371" pname="a" oct="3" dur="2" stem.mod="1slash"/>
@@ -5218,15 +4888,12 @@
                               <note xml:id="n02373" pname="a" oct="3" dur="2" stem.mod="1slash"/>
                            </bTrem>
                         </layer>
-                     </staff>
-                     <staff xml:id="m28s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m28s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m28s18l1" n="1">
                            <mRest xml:id="mr02375"/>
                         </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-29" n="29" facs="#zone-3-6">
-                     <staff xml:id="m29s1" n="1" resp="#app-uploaded-encoding">
+                     </staff></measure>
+               <measure xml:id="measure-29" n="29" facs="#zone-3-6"><staff xml:id="m29s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m29s1l1" n="1">
                            <rest xml:id="r02376" dur="2"/>
                            <beam xml:id="b02377">
@@ -5238,18 +4905,15 @@
                            <note xml:id="n02382" pname="c" oct="5" accid.ges="s" dur="8"/>
                            <rest xml:id="r02383" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m29s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m29s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m29s2l1" n="1">
                            <mRest xml:id="mr02384"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m29s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m29s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m29s3l1" n="1">
                            <mRest xml:id="mr02385"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m29s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m29s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m29s4l1" n="1">
                            <note xml:id="n02386" pname="e" oct="4" tie="m" dur="1"/>
                         </layer>
@@ -5264,56 +4928,46 @@
                            <note xml:id="n02393" pname="e" oct="4" dur="8"/>
                            <rest xml:id="r02394" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m29s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m29s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m29s5l1" n="1">
                            <note xml:id="n02395" pname="g" oct="3" accid="n" tie="i" dur="1"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m29s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m29s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m29s6l1" n="1">
                            <chord xml:id="c02398" dur="1">
                               <note xml:id="n02396" pname="e" oct="4" tie="i"/>
                               <note xml:id="n02397" pname="b" oct="4" tie="i"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m29s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m29s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m29s7l1" n="1">
                            <mRest xml:id="mr02399"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m29s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m29s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m29s8l1" n="1">
                            <mRest xml:id="mr02400"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m29s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m29s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m29s9l1" n="1">
                            <mRest xml:id="mr02401"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m29s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m29s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m29s10l1" n="1">
                            <mRest xml:id="mr02402"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m29s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m29s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m29s11l1" n="1">
                            <mRest xml:id="mr02403"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m29s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m29s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m29s12l1" n="1">
                            <mRest xml:id="mr02404"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m29s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m29s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m29s13l1" n="1">
                            <mRest xml:id="mr02405"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m29s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m29s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m29s14l1" n="1">
                            <beam xml:id="b02406">
                               <note xml:id="n02407" pname="c" oct="6" accid.ges="s" dur="16"/>
@@ -5325,8 +4979,7 @@
                            <rest xml:id="r02412" dur="8"/>
                            <rest xml:id="r02413" dur="2"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m29s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m29s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m29s15l1" n="1">
                            <bTrem xml:id="bt02417" unitdur="8">
                               <chord xml:id="c02416" dur="2" stem.mod="1slash">
@@ -5341,8 +4994,7 @@
                               </chord>
                            </bTrem>
                         </layer>
-                     </staff>
-                     <staff xml:id="m29s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m29s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m29s16l1" n="1">
                            <bTrem xml:id="bt02423" unitdur="8">
                               <note xml:id="n02422" pname="a" oct="3" dur="2" stem.mod="1slash"/>
@@ -5351,26 +5003,19 @@
                               <note xml:id="n02424" pname="a" oct="3" dur="2" stem.mod="1slash"/>
                            </bTrem>
                         </layer>
-                     </staff>
-                     <staff xml:id="m29s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m29s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m29s17l1" n="1">
                            <bTrem xml:id="bt02427" unitdur="8">
                               <note xml:id="n02426" pname="g" oct="3" accid="n" dur="1" stem.mod="1slash"/>
                            </bTrem>
                         </layer>
-                     </staff>
-                     <staff xml:id="m29s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m29s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m29s18l1" n="1">
                            <mRest xml:id="mr02428"/>
                         </layer>
-                     </staff>
-                     <dynam xml:id="d02429" staff="5" tstamp="1" place="below">p</dynam>
-                     <dynam xml:id="d02430" staff="4" tstamp="1" place="below">p</dynam>
-                     <dynam xml:id="d02431" staff="6" tstamp="1" place="below">p</dynam>
-                  </measure>
-                  <sb xml:id="sb-3-7" n="2"/>
-                  <measure xml:id="measure-30" n="30" facs="#zone-3-7">
-                     <staff xml:id="m30s1" n="1" resp="#app-uploaded-encoding">
+                     </staff><dynam xml:id="d02429" staff="5" tstamp="1" place="below">p</dynam><dynam xml:id="d02430" staff="4" tstamp="1" place="below">p</dynam><dynam xml:id="d02431" staff="6" tstamp="1" place="below">p</dynam></measure>
+               <sb xml:id="sb-3-7" n="2"/>
+               <measure xml:id="measure-30" n="30" facs="#zone-3-7"><staff xml:id="m30s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m30s1l1" n="1">
                            <rest xml:id="r02433" dur="2"/>
                            <beam xml:id="b02434">
@@ -5382,18 +5027,15 @@
                            <note xml:id="n02439" pname="c" oct="5" accid.ges="s" dur="8"/>
                            <rest xml:id="r02440" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m30s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m30s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m30s2l1" n="1">
                            <mRest xml:id="mr02441"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m30s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m30s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m30s3l1" n="1">
                            <mRest xml:id="mr02442"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m30s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m30s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m30s4l1" n="1">
                            <note xml:id="n02443" pname="e" oct="4" tie="t" dur="1"/>
                         </layer>
@@ -5408,59 +5050,49 @@
                            <note xml:id="n02450" pname="e" oct="4" dur="8"/>
                            <rest xml:id="r02451" dur="8"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m30s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m30s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m30s5l1" n="1">
                            <chord xml:id="c02454" dur="1">
                               <note xml:id="n02452" pname="g" oct="3" accid="n" tie="m"/>
                               <note xml:id="n02453" pname="a" oct="2" tie="i"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m30s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m30s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m30s6l1" n="1">
                            <chord xml:id="c02457" dur="1">
                               <note xml:id="n02455" pname="e" oct="4" tie="m"/>
                               <note xml:id="n02456" pname="b" oct="4" tie="m"/>
                            </chord>
                         </layer>
-                     </staff>
-                     <staff xml:id="m30s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m30s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m30s7l1" n="1">
                            <mRest xml:id="mr02458"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m30s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m30s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m30s8l1" n="1">
                            <mRest xml:id="mr02459"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m30s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m30s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m30s9l1" n="1">
                            <mRest xml:id="mr02460"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m30s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m30s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m30s10l1" n="1">
                            <mRest xml:id="mr02461"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m30s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m30s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m30s11l1" n="1">
                            <mRest xml:id="mr02462"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m30s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m30s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m30s12l1" n="1">
                            <mRest xml:id="mr02463"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m30s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m30s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m30s13l1" n="1">
                            <mRest xml:id="mr02464"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m30s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m30s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m30s14l1" n="1">
                            <beam xml:id="b02465">
                               <note xml:id="n02466" pname="c" oct="6" accid.ges="s" dur="16"/>
@@ -5472,8 +5104,7 @@
                            <rest xml:id="r02471" dur="8"/>
                            <rest xml:id="r02472" dur="2"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m30s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m30s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m30s15l1" n="1">
                            <bTrem xml:id="bt02476" unitdur="8">
                               <chord xml:id="c02475" dur="2" stem.mod="1slash">
@@ -5488,8 +5119,7 @@
                               </chord>
                            </bTrem>
                         </layer>
-                     </staff>
-                     <staff xml:id="m30s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m30s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m30s16l1" n="1">
                            <bTrem xml:id="bt02482" unitdur="8">
                               <note xml:id="n02481" pname="a" oct="3" dur="2" stem.mod="1slash"/>
@@ -5498,34 +5128,28 @@
                               <note xml:id="n02483" pname="a" oct="3" dur="2" stem.mod="1slash"/>
                            </bTrem>
                         </layer>
-                     </staff>
-                     <staff xml:id="m30s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m30s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m30s17l1" n="1">
                            <bTrem xml:id="bt02486" unitdur="8">
                               <note xml:id="n02485" pname="g" oct="3" accid="n" dur="1" stem.mod="1slash"/>
                            </bTrem>
                         </layer>
-                     </staff>
-                     <staff xml:id="m30s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m30s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m30s18l1" n="1">
                            <bTrem xml:id="bt02488" unitdur="8">
                               <note xml:id="n02487" pname="g" oct="3" accid="n" dur="1" stem.mod="1slash"/>
                            </bTrem>
                         </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-31" n="31" facs="#zone-3-8">
-                     <staff xml:id="m31s1" n="1" resp="#app-uploaded-encoding">
+                     </staff></measure>
+               <measure xml:id="measure-31" n="31" facs="#zone-3-8"><staff xml:id="m31s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m31s1l1" n="1">
                            <mRest xml:id="mr02489"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m31s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m31s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m31s2l1" n="1">
                            <mRest xml:id="mr02490"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m31s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m31s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m31s3l1" n="1">
                            <beam xml:id="b02491">
                               <chord xml:id="c02494" dur="8">
@@ -5564,8 +5188,7 @@
                               </chord>
                            </beam>
                         </layer>
-                     </staff>
-                     <staff xml:id="m31s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m31s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m31s4l1" n="1">
                            <beam xml:id="b02517">
                               <chord xml:id="c02520" dur="8" artic="stacc">
@@ -5604,8 +5227,7 @@
                               </chord>
                            </beam>
                         </layer>
-                     </staff>
-                     <staff xml:id="m31s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m31s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m31s5l1" n="1">
                            <chord xml:id="c02545" dur="8">
                               <note xml:id="n02543" pname="g" oct="3" accid.ges="n" tie="t"/>
@@ -5615,8 +5237,7 @@
                            <rest xml:id="r02547" dur="4"/>
                            <rest xml:id="r02548" dur="2"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m31s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m31s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m31s6l1" n="1">
                            <chord xml:id="c02551" dur="8">
                               <note xml:id="n02549" pname="e" oct="4" tie="t"/>
@@ -5626,43 +5247,35 @@
                            <rest xml:id="r02553" dur="4"/>
                            <rest xml:id="r02554" dur="2"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m31s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m31s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m31s7l1" n="1">
                            <mRest xml:id="mr02555"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m31s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m31s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m31s8l1" n="1">
                            <mRest xml:id="mr02556"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m31s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m31s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m31s9l1" n="1">
                            <mRest xml:id="mr02557"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m31s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m31s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m31s10l1" n="1">
                            <mRest xml:id="mr02558"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m31s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m31s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m31s11l1" n="1">
                            <mRest xml:id="mr02559"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m31s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m31s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m31s12l1" n="1">
                            <mRest xml:id="mr02560"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m31s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m31s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m31s13l1" n="1">
                            <mRest xml:id="mr02561"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m31s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m31s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m31s14l1" n="1">
                            <beam xml:id="b02562">
                               <note xml:id="n02563" pname="c" oct="6" accid.ges="s" dur="8" artic="stacc"/>
@@ -5677,8 +5290,7 @@
                               <note xml:id="n02571" pname="g" oct="5" accid="n" dur="8" artic="stacc"/>
                            </beam>
                         </layer>
-                     </staff>
-                     <staff xml:id="m31s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m31s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m31s15l1" n="1">
                            <beam xml:id="b02572">
                               <note xml:id="n02573" pname="e" oct="5" dur="8" artic="stacc"/>
@@ -5693,8 +5305,7 @@
                               <note xml:id="n02581" pname="b" oct="4" dur="8" artic="stacc"/>
                            </beam>
                         </layer>
-                     </staff>
-                     <staff xml:id="m31s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m31s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m31s16l1" n="1">
                            <bTrem xml:id="bt02583" unitdur="8">
                               <note xml:id="n02582" pname="a" oct="4" dur="2" stem.mod="1slash"/>
@@ -5703,40 +5314,30 @@
                               <note xml:id="n02584" pname="a" oct="4" dur="2" stem.mod="1slash"/>
                            </bTrem>
                         </layer>
-                     </staff>
-                     <staff xml:id="m31s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m31s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m31s17l1" n="1">
                            <note xml:id="n02586" pname="a" oct="2" dur="8"/>
                            <rest xml:id="r02587" dur="8"/>
                            <rest xml:id="r02588" dur="4"/>
                            <rest xml:id="r02589" dur="2"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m31s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m31s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m31s18l1" n="1">
                            <note xml:id="n02590" pname="a" oct="2" dur="8"/>
                            <rest xml:id="r02591" dur="8"/>
                            <rest xml:id="r02592" dur="4"/>
                            <rest xml:id="r02593" dur="2"/>
                         </layer>
-                     </staff>
-                     <dynam xml:id="d02594" staff="4" tstamp="1" place="below">p</dynam>
-                     <dynam xml:id="d02595" staff="14" tstamp="1" place="below">p cresc.</dynam>
-                     <dynam xml:id="d02596" staff="15" tstamp="1" place="below">p cresc.</dynam>
-                     <dynam xml:id="d02597" staff="16" tstamp="1" place="below">p cresc.</dynam>
-                  </measure>
-                  <measure xml:id="measure-32" n="32" facs="#zone-3-9" right="dbl">
-                     <staff xml:id="m32s1" n="1" resp="#app-uploaded-encoding">
+                     </staff><dynam xml:id="d02594" staff="4" tstamp="1" place="below">p</dynam><dynam xml:id="d02595" staff="14" tstamp="1" place="below">p cresc.</dynam><dynam xml:id="d02596" staff="15" tstamp="1" place="below">p cresc.</dynam><dynam xml:id="d02597" staff="16" tstamp="1" place="below">p cresc.</dynam></measure>
+               <measure xml:id="measure-32" n="32" facs="#zone-3-9" right="dbl"><staff xml:id="m32s1" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="m32s1l1" n="1">
                            <mRest xml:id="mr02598"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m32s2" n="2" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m32s2" n="2" resp="#app-uploaded-encoding">
                         <layer xml:id="m32s2l1" n="1">
                            <mRest xml:id="mr02599"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m32s3" n="3" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m32s3" n="3" resp="#app-uploaded-encoding">
                         <layer xml:id="m32s3l1" n="1">
                            <bTrem xml:id="bt02601" unitdur="8">
                               <note xml:id="n02600" pname="a" oct="4" dur="2" stem.mod="1slash"/>
@@ -5745,8 +5346,7 @@
                               <note xml:id="n02602" pname="a" oct="4" dur="2" stem.mod="1slash"/>
                            </bTrem>
                         </layer>
-                     </staff>
-                     <staff xml:id="m32s4" n="4" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m32s4" n="4" resp="#app-uploaded-encoding">
                         <layer xml:id="m32s4l1" n="1">
                            <beam xml:id="b02604">
                               <note xml:id="n02605" pname="a" oct="4" dur="8" artic="stacc"/>
@@ -5761,8 +5361,7 @@
                               <note xml:id="n02613" pname="e" oct="4" dur="8" artic="stacc"/>
                            </beam>
                         </layer>
-                     </staff>
-                     <staff xml:id="m32s5" n="5" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m32s5" n="5" resp="#app-uploaded-encoding">
                         <layer xml:id="m32s5l1" n="1">
                            <beam xml:id="b02614">
                               <note xml:id="n02615" pname="a" oct="3" dur="8" artic="stacc"/>
@@ -5777,48 +5376,39 @@
                               <note xml:id="n02623" pname="e" oct="3" dur="8" artic="stacc"/>
                            </beam>
                         </layer>
-                     </staff>
-                     <staff xml:id="m32s6" n="6" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m32s6" n="6" resp="#app-uploaded-encoding">
                         <layer xml:id="m32s6l1" n="1">
                            <mRest xml:id="mr02624"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m32s7" n="7" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m32s7" n="7" resp="#app-uploaded-encoding">
                         <layer xml:id="m32s7l1" n="1">
                            <mRest xml:id="mr02625"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m32s8" n="8" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m32s8" n="8" resp="#app-uploaded-encoding">
                         <layer xml:id="m32s8l1" n="1">
                            <mRest xml:id="mr02626"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m32s9" n="9" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m32s9" n="9" resp="#app-uploaded-encoding">
                         <layer xml:id="m32s9l1" n="1">
                            <mRest xml:id="mr02627"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m32s10" n="10" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m32s10" n="10" resp="#app-uploaded-encoding">
                         <layer xml:id="m32s10l1" n="1">
                            <mRest xml:id="mr02628"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m32s11" n="11" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m32s11" n="11" resp="#app-uploaded-encoding">
                         <layer xml:id="m32s11l1" n="1">
                            <mRest xml:id="mr02629"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m32s12" n="12" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m32s12" n="12" resp="#app-uploaded-encoding">
                         <layer xml:id="m32s12l1" n="1">
                            <mRest xml:id="mr02630"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m32s13" n="13" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m32s13" n="13" resp="#app-uploaded-encoding">
                         <layer xml:id="m32s13l1" n="1">
                            <mRest xml:id="mr02631"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m32s14" n="14" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m32s14" n="14" resp="#app-uploaded-encoding">
                         <layer xml:id="m32s14l1" n="1">
                            <beam xml:id="b02632">
                               <note xml:id="n02633" pname="f" oct="5" accid.ges="s" dur="8" artic="stacc"/>
@@ -5833,8 +5423,7 @@
                               <note xml:id="n02641" pname="c" oct="5" accid.ges="s" dur="8" artic="stacc"/>
                            </beam>
                         </layer>
-                     </staff>
-                     <staff xml:id="m32s15" n="15" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m32s15" n="15" resp="#app-uploaded-encoding">
                         <layer xml:id="m32s15l1" n="1">
                            <beam xml:id="b02642">
                               <note xml:id="n02643" pname="a" oct="4" dur="8"/>
@@ -5849,25 +5438,21 @@
                               <note xml:id="n02651" pname="e" oct="4" dur="8"/>
                            </beam>
                         </layer>
-                     </staff>
-                     <staff xml:id="m32s16" n="16" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m32s16" n="16" resp="#app-uploaded-encoding">
                         <layer xml:id="m32s16l1" n="1">
                            <bTrem xml:id="bt02653" unitdur="8">
                               <note xml:id="n02652" pname="a" oct="3" dur="1" stem.mod="1slash"/>
                            </bTrem>
                         </layer>
-                     </staff>
-                     <staff xml:id="m32s17" n="17" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m32s17" n="17" resp="#app-uploaded-encoding">
                         <layer xml:id="m32s17l1" n="1">
                            <mRest xml:id="mr02654"/>
                         </layer>
-                     </staff>
-                     <staff xml:id="m32s18" n="18" resp="#app-uploaded-encoding">
+                     </staff><staff xml:id="m32s18" n="18" resp="#app-uploaded-encoding">
                         <layer xml:id="m32s18l1" n="1">
                            <mRest xml:id="mr02655"/>
                         </layer>
-                     </staff>
-                  </measure>
+                     </staff></measure>
                </section>
                <section xml:id="section-1-3" n="3" label="Tempo I">
                   <measure xml:id="measure-33" n="33" facs="#zone-3-10">
